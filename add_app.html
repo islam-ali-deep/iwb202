@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة تطبيق جديد</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>إضافة تطبيق جديد</h2>
+    <img src="images/logo.png" alt="logo">
+</header>
+<section>
+        <div class="transfers">
+            <a href="home.html">الرئيسية</a>
+            <a href="AboutUs.html">من نحن</a>
+            <a href="apps.html">التطبيقات</a>
+            <a href="add_app.html">إضافة تطبيق</a>
+        </div>
+    </section>
+<main>
+    <form id="appForm">
+        <label> (بدون فراغات EN فقط) اسم التطبيق</label>
+        <input type="text" id="appName" placeholder="مثال: ChatGPT">
+        <div class="error" id="nameError"></div>
+
+        <label>(EN فقط) الشركة المصنعة </label>
+        <input type="text" id="company" placeholder="مثال: OpenAI">
+        <div class="error" id="companyError"></div>
+
+        <label>الموقع الإلكتروني</label>
+        <input type="url" id="website" placeholder="https://example.com">
+        <div class="error" id="websiteError"></div>
+
+        <label>مجاني أم لا؟</label>
+        <input type="radio" name="free" value="yes"> مجاني
+        <input type="radio" name="free" value="no"> غير مجاني
+        <div class="error" id="freeError"></div>
+
+        <label>مجال الاستخدام</label>
+        <select id="field">
+            <option value="">-- اختر المجال --</option>
+            <option value="Education">Education</option>
+            <option value="E-Commerce">E-Commerce</option>
+            <option value="Robotics">Robotics</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Entertainment">Entertainment</option>
+        </select>
+        <div class="error" id="fieldError"></div>
+
+        <label>شرح مختصر</label>
+        <textarea id="description" rows="4" placeholder="اكتب شرحاً مختصراً..."></textarea>
+        <div class="error" id="descError"></div>
+
+        <div class="btns">
+            <button type="button" id="submitBtn">إرسال</button>
+            <button type="reset">إعادة</button>
+        </div>
+    </form>
+</main>
+
+
+<script src="java/myFunctions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صفحة التطبيقات</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+    <h2>التطبيقات</h2>
+    <img src="images/logo.png" alt="logo">
+   
+</header>
+<section>
+        <div class="transfers">
+            <a href="home.html">الرئيسية</a>
+            <a href="AboutUs.html">من نحن</a>
+            <a href="apps.html">التطبيقات</a>
+            <a href="add_app.html">إضافة تطبيق</a>
+        </div>
+    </section>
+<table cellpadding="5" style="margin: 70px auto; ">
+    <tr>
+        <th>اظهار التفاصيل</th>
+        <th>مجاني</th>
+        <th>مجال الاستخدام</th>
+        <th>اسم الشركة المطورة</th>
+        <th>اسم التطبيق</th>
+    </tr>
+
+    <!-- تطبيق 1 -->
+    <tr>        
+        <td><input type="checkbox" onclick="toggleDetails(0)"></td>
+        <td><i class="fas fa-check" style="color:green;"></i></td>
+        <td>دردشة ذكية، مساعدة كتابية، تعليم، برمجة</td>
+        <td>OpenAI</td>
+        <td>ChatGPT</td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div class="details" id="details-0">
+                <p><strong>عنوان الموقع الإلكتروني:</strong> <a href="https://chatgpt.com/">https://chatgpt.com/</a>
+                <p><strong>:شرح مختصر</strong> 
+                    <li>يستخدم نموذج GPT-4 وGPT-3.5</li>
+                    <li>متاح عبر الويب والتطبيقات المحمولة</li>
+                    <li>يقدم ميزات مثل الترجمة، تلخيص النصوص، والإجابة على الأسئلة</li></p>
+                          <p><strong>فيديو شرح:</strong></p>
+                            <div class="video-wrapper">
+                                <video id="video-chatgpt" width="560" height="315" controls controls>
+                                    <source src="videos/What is ChatGPT (a simple one minute overview)(360P).mp4" type="video/mp4">
+                                    متصفحك لا يدعم الفيديو.
+                                </video>
+                            </div>
+                <p><strong>شعار :</strong> <img src="images/logo chatgpt.png" alt="Logo" width="50"></p>
+
+            </div>
+        </td>
+    </tr>
+
+    <!-- تطبيق 2 -->
+    <tr>
+        <td><input type="checkbox" onclick="toggleDetails(1)"></td>
+        <td><i class="fas fa-check" style="color:green;"></i></td>
+        <td>مساعد ذكي، برمجة، إنشاء محتوى</td>
+        <td>Google</td>
+        <td>Google Gemini</td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div class="details" id="details-1">
+                <p><strong>عنوان الموقع الإلكتروني:</strong><a href="www.app2.com">www.app2.com</a> </p>
+                <p><strong>:شرح مختصر</strong> 
+                <li>يقدم أدوات مثل Flow، Whisk، Veo 3 Fast لإنشاء الفيديوهات</li>
+                <li>يتكامل مع خدمات Google الأخرى</li>
+                </p>
+                      <p><strong>فيديو شرح:</strong></p>
+                    <div class="video-wrapper">
+                        <video id="video-gemini" width="560" height="315" controls controls>
+                            <source src="videos/What is Google Gemini (in about a minute)(360P).mp4" type="video/mp4">
+                            متصفحك لا يدعم الفيديو.
+                        </video>
+                    </div>
+                <p><strong>شعار :</strong> <img src="images/logo gemini.png" alt="Logo" width="50"></p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- تطبيق 3 -->
+    <tr>
+        <td><input type="checkbox" onclick="toggleDetails(2)"></td>
+        <td><i class="fas fa-check" style="color:green;"></i></td>
+        <td>دردشة ذكية، تحليل بيانات، إنشاء محتوى</td>
+        <td>xAI</td>
+        <td>Grok</td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div class="details" id="details-2">
+                <p><strong>عنوان الموقع الإلكتروني:</strong><a href="https://x.com/grok">https://x.com/grok</a> </p>
+                <p><strong>:شرح مختصر</strong> 
+                <li>يتميز بنغمة فريدة وأسلوب ساخر</li>
+                <li>يتكامل مع منصة X (تويتر سابقًا)</li>
+                </p>
+                      <p><strong>فيديو شرح:</strong></p>
+      <div class="video-wrapper">
+         <iframe width="560" height="315" controls controls
+          src="https://www.youtube.com/embed/OQsLrZ-7KZ4?si=uGKCVrWny3xLkDKR" 
+                    title="YouTube video player"
+                     frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen></iframe>
+      </div>
+                <p><strong>شعار :</strong> <img src="images/logo grok.png" alt="Logo" width="50"></p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- تطبيق 4 -->
+    <tr>
+        <td><input type="checkbox" onclick="toggleDetails(3)"></td>
+        <td><i class="fas fa-times" style="color:red;"></i></td>
+        <td> أداة كتابة مدعومة بالذكاء الاصطناعي لمقالات، مدونات، محتوى تسويقي</td>
+        <td>jasper.ai </td>
+        <td>jasper </td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div class="details" id="details-3">
+                <p><strong>عنوان الموقع الإلكتروني:</strong><a href="https://www.jasper.ai">https://www.jasper.ai</a> </p>
+                 <li>أداة كتابة مدعومة بالذكاء الاصطناعي تساعد على إنشاء مقالات، منشورات مدونة، نصوص تسويقية وإعلانات بسرعة وكفاءة.</li>
+                    <li>تقدم اقتراحات محتوى ذكية ومتنوعة بناءً على مدخلات المستخدم، مع تحسين الأسلوب والنبرة وفق الغرض المطلوب.</li>
+                    <li>توفر قوالب جاهزة لتسهيل كتابة أنواع مختلفة من المحتوى مثل البريد الإلكتروني، منشورات وسائل التواصل، وصف المنتجات، والمدونات.</li>
+                    <li>تدعم اللغة الإنجليزية بشكل كامل وتساعد على توفير الوقت وتحسين جودة الكتابة مقارنة بالكتابة اليدوية التقليدية.</li> </p>
+                      <p><strong>فيديو شرح:</strong></p>
+      <div class="video-wrapper">
+            <iframe width="560" height="315" controls controls
+             src="https://www.youtube.com/embed/vs8l1xWwYqo?si=-zFjF-9GBKMTp2UH" 
+             title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              referrerpolicy="strict-origin-when-cross-origin" 
+              allowfullscreen>
+            </iframe>
+      </div>
+                <p><strong>شعار:</strong> <img src="images/jasper.ai logo.png" alt="Logo" width="50"></p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- تطبيق 5 -->
+    <tr>
+        <td><input type="checkbox" onclick="toggleDetails(4)"></td>
+        <td><i class="fas fa-times" style="color:red;"></i></td>
+        <td>مساعد ذكي لكتابة الشيفرات البرمجية</td>
+        <td>Tabnine</td>
+        <td>Tabnine</td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div class="details" id="details-4">
+                <p><strong>عنوان الموقع الإلكتروني:</strong><a href="https://www.tabnine.com/">https://www.tabnine.com/</a> </p>
+                <p><strong>:شرح مختصر</strong> 
+                <li>يستخدم الذكاء الاصطناعي لتقديم اقتراحات ذكية أثناء كتابة الشيفرات البرمجية</li>
+                <li>يتكامل مع بيئات التطوير المتكاملة (IDEs) مثل VS Code وJetBrains</li>
+                <li>يدعم العديد من لغات البرمجة ويوفر اقتراحات مخصصة بناءً على أسلوب البرمجة الخاص بك</li>
+                <li>متاح عبر اشتراك شهري أو سنوي</li> </p>
+                <p><strong>فيديو شرح:</strong></p>
+                <div class="video-wrapper">
+                    <video id="video-tabnine" width="560" height="315" controls preload="none">
+                            <source src="videos/tabnine الذكاء الاصطناعي التوليدي للتنبؤ بالأسطر التالية من التعليمات البرمجية(360P).mp4" type="video/mp4">
+                            متصفحك لا يدعم الفيديو.
+                    </video>
+                    <button onclick="document.getElementById('video-tabnine').play()">  تشغيل الفيديو</button>
+                </div>
+                <p><strong>شعار:</strong> <img src="images/logo tabnine.jfif" alt="Logo" width="50"></p>
+            </div>
+        </td>
+    </tr>
+</table>
+<script src="java/myFunctions.js"></script>
+
+</body>
+</html>
+
